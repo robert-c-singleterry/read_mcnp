@@ -1,0 +1,291 @@
+****************************************************************************
+MAKE SURE ALL CELL AND SURFACE NUMBERS ARE LESS THAN 100,000 OR 1 TO 99,999!
+****************************************************************************
+Code           : mcnp
+Version        :    6.mpi
+Problem ID     :  01/14/20 18:10:56
+Dump number    :              11
+Histories      :        20000000
+Random numbers :   7674543190429
+Title: gcr shield disitribution
+The number of tallys in this file is              10
+The tally numbers in this file are:     14     24    901     34     44     54     64    911     74    921
+ Size of tnum      in Bytes =                     40
+ Size of partnum   in Bytes =                     40
+ Size of detect    in Bytes =                     40
+ Size of particles in Bytes =                   1600
+ Size of talcom    in Bytes =                   7500
+ Size of Fbnum     in Bytes =                     40
+ Size of Dbnum     in Bytes =                     40
+ Size of Ubnum     in Bytes =                     40
+ Size of Sbnum     in Bytes =                     40
+ Size of Mbnum     in Bytes =                     40
+ Size of Cbnum     in Bytes =                     40
+ Size of Ebnum     in Bytes =                     40
+ Size of Tbnum     in Bytes =                     40
+ Size of Utot      in Bytes =                     20
+ Size of Stot      in Bytes =                     20
+ Size of Mtot      in Bytes =                     20
+ Size of Ctot      in Bytes =                     20
+ Size of Etot      in Bytes =                     20
+ Size of Ttot      in Bytes =                     20
+ Size of tuser     in Bytes =                     40
+ Size of tseg      in Bytes =                     40
+ Size of tmul      in Bytes =                     40
+ Size of tcos      in Bytes =                     40
+ Size of tenergy   in Bytes =                     40
+ Size of ttime     in Bytes =                     40
+ Size of Cf        in Bytes =                     40
+ Size of Ef        in Bytes =                     40
+ Size of Tf        in Bytes =                     40
+ Size of sets      in Bytes =                     40
+ Size of setnum    in Bytes =                    320
+ Size of celsurf   in Bytes =                     40
+ Size of cosine    in Bytes =                    240
+ Size of energy    in Bytes =                   6560
+ Size of time      in Bytes =                     80
+ Size of user      in Bytes =                   2160
+ Size of tfcnps    in Bytes =                    800
+ Size of tfctal    in Bytes =                    800
+ Size of tfcerr    in Bytes =                    800
+ Size of tfcfom    in Bytes =                    800
+ Size of tallynum  in Bytes =                     40
+ Size of tal       in Bytes =                 531360
+ Size of err       in Bytes =                 531360
+ Total Size in Bytes/MB     =                1085602   1.03531074523926     
+Reading line      5, tally     14 tnum, partnum, detect, idum, particles
+Reading line      6, tally     14 talcom
+Reading line      7, tally     14 Fbnum, celsurf
+Reading line      8, tally     14 Dbnum
+Reading line      9, tally     14 Utot, Ubnum, user
+Reading line     10, tally     14 Stot, Sbnum, tseg
+Reading line     11, tally     14 Mtot, Mbnum, tmul
+Reading line     12, tally     14 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     13, tally     14 Etot, Ebnum, Ef, temnergy, energy
+Reading line     14, tally     14 Ttot, Tbnum, Tf, ttime, time
+Reading line     15, tally     14 tal, err
+ Tbnum:            1
+ Ebnum:           72
+ Cbnum:            1
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line     16, tally     14 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line     17, tally     24 tnum, partnum, detect, idum, particles
+Reading line     18, tally     24 talcom
+Reading line     19, tally     24 Fbnum, celsurf
+Reading line     20, tally     24 Dbnum
+Reading line     21, tally     24 Utot, Ubnum, user
+Reading line     22, tally     24 Stot, Sbnum, tseg
+Reading line     23, tally     24 Mtot, Mbnum, tmul
+Reading line     24, tally     24 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     25, tally     24 Etot, Ebnum, Ef, temnergy, energy
+Reading line     26, tally     24 Ttot, Tbnum, Tf, ttime, time
+Reading line     27, tally     24 tal, err
+ Tbnum:            1
+ Ebnum:           37
+ Cbnum:            1
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line     28, tally     24 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line     29, tally    901 tnum, partnum, detect, idum, particles
+Reading line     30, tally    901 talcom
+Reading line     31, tally    901 Fbnum, celsurf
+Reading line     32, tally    901 Dbnum
+Reading line     33, tally    901 Utot, Ubnum, user
+Reading line     34, tally    901 Stot, Sbnum, tseg
+Reading line     35, tally    901 Mtot, Mbnum, tmul
+Reading line     36, tally    901 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     37, tally    901 Etot, Ebnum, Ef, temnergy, energy
+Reading line     38, tally    901 Ttot, Tbnum, Tf, ttime, time
+Reading line     39, tally    901 tal, err
+ Tbnum:            1
+ Ebnum:           82
+ Cbnum:            3
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line     40, tally    901 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line     41, tally     34 tnum, partnum, detect, idum, particles
+Reading line     42, tally     34 talcom
+Reading line     43, tally     34 Fbnum, celsurf
+Reading line     44, tally     34 Dbnum
+Reading line     45, tally     34 Utot, Ubnum, user
+Reading line     46, tally     34 Stot, Sbnum, tseg
+Reading line     47, tally     34 Mtot, Mbnum, tmul
+Reading line     48, tally     34 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     49, tally     34 Etot, Ebnum, Ef, temnergy, energy
+Reading line     50, tally     34 Ttot, Tbnum, Tf, ttime, time
+Reading line     51, tally     34 tal, err
+ Tbnum:            1
+ Ebnum:           25
+ Cbnum:            1
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line     52, tally     34 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line     53, tally     44 tnum, partnum, detect, idum, particles
+Reading line     54, tally     44 talcom
+Reading line     55, tally     44 Fbnum, celsurf
+Reading line     56, tally     44 Dbnum
+Reading line     57, tally     44 Utot, Ubnum, user
+Reading line     58, tally     44 Stot, Sbnum, tseg
+Reading line     59, tally     44 Mtot, Mbnum, tmul
+Reading line     60, tally     44 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     61, tally     44 Etot, Ebnum, Ef, temnergy, energy
+Reading line     62, tally     44 Ttot, Tbnum, Tf, ttime, time
+Reading line     63, tally     44 tal, err
+ Tbnum:            1
+ Ebnum:           25
+ Cbnum:            1
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line     64, tally     44 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line     65, tally     54 tnum, partnum, detect, idum, particles
+Reading line     66, tally     54 talcom
+Reading line     67, tally     54 Fbnum, celsurf
+Reading line     68, tally     54 Dbnum
+Reading line     69, tally     54 Utot, Ubnum, user
+Reading line     70, tally     54 Stot, Sbnum, tseg
+Reading line     71, tally     54 Mtot, Mbnum, tmul
+Reading line     72, tally     54 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     73, tally     54 Etot, Ebnum, Ef, temnergy, energy
+Reading line     74, tally     54 Ttot, Tbnum, Tf, ttime, time
+Reading line     75, tally     54 tal, err
+ Tbnum:            1
+ Ebnum:           25
+ Cbnum:            1
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line     76, tally     54 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line     77, tally     64 tnum, partnum, detect, idum, particles
+Reading line     78, tally     64 talcom
+Reading line     79, tally     64 Fbnum, celsurf
+Reading line     80, tally     64 Dbnum
+Reading line     81, tally     64 Utot, Ubnum, user
+Reading line     82, tally     64 Stot, Sbnum, tseg
+Reading line     83, tally     64 Mtot, Mbnum, tmul
+Reading line     84, tally     64 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     85, tally     64 Etot, Ebnum, Ef, temnergy, energy
+Reading line     86, tally     64 Ttot, Tbnum, Tf, ttime, time
+Reading line     87, tally     64 tal, err
+ Tbnum:            1
+ Ebnum:           25
+ Cbnum:            1
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line     88, tally     64 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line     89, tally    911 tnum, partnum, detect, idum, particles
+Reading line     90, tally    911 talcom
+Reading line     91, tally    911 Fbnum, celsurf
+Reading line     92, tally    911 Dbnum
+Reading line     93, tally    911 Utot, Ubnum, user
+Reading line     94, tally    911 Stot, Sbnum, tseg
+Reading line     95, tally    911 Mtot, Mbnum, tmul
+Reading line     96, tally    911 Ctot, Cbnum, Cf, tcos, cosine
+Reading line     97, tally    911 Etot, Ebnum, Ef, temnergy, energy
+Reading line     98, tally    911 Ttot, Tbnum, Tf, ttime, time
+Reading line     99, tally    911 tal, err
+ Tbnum:            1
+ Ebnum:           82
+ Cbnum:            3
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:            1
+ Dbnum:            1
+ Fbnum:            1
+Reading line    100, tally    911 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line    101, tally     74 tnum, partnum, detect, idum, particles
+Reading line    102, tally     74 talcom
+Reading line    103, tally     74 Fbnum, celsurf
+Reading line    104, tally     74 Dbnum
+Reading line    105, tally     74 Utot, Ubnum, user
+Reading line    106, tally     74 Stot, Sbnum, tseg
+Reading line    107, tally     74 Mtot, Mbnum, tmul
+Reading line    108, tally     74 Ctot, Cbnum, Cf, tcos, cosine
+Reading line    109, tally     74 Etot, Ebnum, Ef, temnergy, energy
+Reading line    110, tally     74 Ttot, Tbnum, Tf, ttime, time
+Reading line    111, tally     74 tal, err
+ Tbnum:            1
+ Ebnum:           25
+ Cbnum:            1
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:           27
+ Dbnum:            1
+ Fbnum:            1
+Reading line    112, tally     74 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Reading line    113, tally    921 tnum, partnum, detect, idum, particles
+Reading line    114, tally    921 talcom
+Reading line    115, tally    921 Fbnum, celsurf
+Reading line    116, tally    921 Dbnum
+Reading line    117, tally    921 Utot, Ubnum, user
+Reading line    118, tally    921 Stot, Sbnum, tseg
+Reading line    119, tally    921 Mtot, Mbnum, tmul
+Reading line    120, tally    921 Ctot, Cbnum, Cf, tcos, cosine
+Reading line    121, tally    921 Etot, Ebnum, Ef, temnergy, energy
+Reading line    122, tally    921 Ttot, Tbnum, Tf, ttime, time
+Reading line    123, tally    921 tal, err
+ Tbnum:            1
+ Ebnum:           82
+ Cbnum:            3
+ Mbnum:            1
+ Sbnum:            1
+ Ubnum:           27
+ Dbnum:            1
+ Fbnum:            1
+Reading line    124, tally    921 dum, sets, setnum, tfcnps, tfctal, tfcerr, tfcfom
+Checking Tally number:      14     Converting Tally    14                to index,zaid,name:     1 Neutron         00001
+Checking Tally number:      24     Converting Tally    24                to index,zaid,name:     2 Proton          01001
+Checking Tally number:     901
+Checking Tally number:      34     Converting Tally    34                to index,zaid,name:     3 Deuteron        01002
+Checking Tally number:      44     Converting Tally    44                to index,zaid,name:     4 Triton          01003
+Checking Tally number:      54     Converting Tally    54                to index,zaid,name:     5 Helion          02003
+Checking Tally number:      64     Converting Tally    64                to index,zaid,name:     6 Alpha           02004
+Checking Tally number:     911
+Checking Tally number:      74     Converting Tally    74 user bin     1 to index,zaid,name:     7 Heavy_Ion_Li07  03007
+                                   Converting Tally    74 user bin     2 to index,zaid,name:     8 Heavy_Ion_Be09  04009
+                                   Converting Tally    74 user bin     3 to index,zaid,name:     9 Heavy_Ion_B_11  05011
+                                   Converting Tally    74 user bin     4 to index,zaid,name:    10 Heavy_Ion_C_12  06012
+                                   Converting Tally    74 user bin     5 to index,zaid,name:    11 Heavy_Ion_N_14  07014
+                                   Converting Tally    74 user bin     6 to index,zaid,name:    12 Heavy_Ion_O_16  08016
+                                   Converting Tally    74 user bin     7 to index,zaid,name:    13 Heavy_Ion_F_19  09019
+                                   Converting Tally    74 user bin     8 to index,zaid,name:    14 Heavy_Ion_Ne20  10020
+                                   Converting Tally    74 user bin     9 to index,zaid,name:    15 Heavy_Ion_Na23  11023
+                                   Converting Tally    74 user bin    10 to index,zaid,name:    16 Heavy_Ion_Mg24  12024
+                                   Converting Tally    74 user bin    11 to index,zaid,name:    17 Heavy_Ion_Al27  13027
+                                   Converting Tally    74 user bin    12 to index,zaid,name:    18 Heavy_Ion_Si28  14028
+                                   Converting Tally    74 user bin    13 to index,zaid,name:    19 Heavy_Ion_P_31  15031
+                                   Converting Tally    74 user bin    14 to index,zaid,name:    20 Heavy_Ion_S_32  16032
+                                   Converting Tally    74 user bin    15 to index,zaid,name:    21 Heavy_Ion_Cl35  17035
+                                   Converting Tally    74 user bin    16 to index,zaid,name:    22 Heavy_Ion_Ar40  18040
+                                   Converting Tally    74 user bin    17 to index,zaid,name:    23 Heavy_Ion_K_39  19039
+                                   Converting Tally    74 user bin    18 to index,zaid,name:    24 Heavy_Ion_Ca40  20040
+                                   Converting Tally    74 user bin    19 to index,zaid,name:    25 Heavy_Ion_Sc45  21045
+                                   Converting Tally    74 user bin    20 to index,zaid,name:    26 Heavy_Ion_Ti48  22048
+                                   Converting Tally    74 user bin    21 to index,zaid,name:    27 Heavy_Ion_V_51  23051
+                                   Converting Tally    74 user bin    22 to index,zaid,name:    28 Heavy_Ion_Cr52  24052
+                                   Converting Tally    74 user bin    23 to index,zaid,name:    29 Heavy_Ion_Mn55  25055
+                                   Converting Tally    74 user bin    24 to index,zaid,name:    30 Heavy_Ion_Fe56  26056
+                                   Converting Tally    74 user bin    25 to index,zaid,name:    31 Heavy_Ion_Co59  27059
+                                   Converting Tally    74 user bin    26 to index,zaid,name:    32 Heavy_Ion_Ni59  28059
+Checking Tally number:     921
+ Test passed.
