@@ -1,8 +1,8 @@
 Program test
 !
   Use kind_parameters_mod
-  Use coeff_data_mod
   Use statistical_math_data_mod
+  Use coeff_data_mod
   Use mcnp_data_mod
 !
   Implicit None
@@ -12,8 +12,8 @@ Program test
   Character(LEN=1024)              :: FILE
   Logical                          :: debug=.true.
   Type ( Statistical_Math_Data_1 ) :: P, E
-  Type ( MCNP_Data )               :: MC
   Type ( Coeff_Data )              :: CD
+  Type ( MCNP_Data )               :: MC
 !
   Call GET_COMMAND_ARGUMENT ( 1, FILE )
   bc = 0_ikind
@@ -28,7 +28,7 @@ Program test
 !
   Else
 !
-     Call MC%Get_MCNP_Data ( FILE, CD, 0_ikind, debug )
+     Call MC%Get_MCNP_Data ( FILE, 0_ikind, debug )
 !
      If ( debug ) Then
         Open ( newunit=LU, file='M_EP.dat', status='replace' )

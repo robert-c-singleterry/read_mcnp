@@ -19,7 +19,7 @@ Contains
     Call RMD%Read_MCTAL ( LU, debug )
     Close ( unit=LU )
 !
-    Call MC%Convert ( RMD, CD, tally_bin, debug )
+    Call MC%Convert ( RMD, tally_bin, debug )
 !
     Call RMD%Deal_MCTAL ( )
 !
@@ -31,10 +31,13 @@ Contains
 !
   Module Procedure Convert
 !
+     Use coeff_data_mod
+!
     Integer(KIND=ikind)    :: tally, energy, zaid, zaid_first=1_ikind, zaid_last=0_ikind
     Real(KIND=rkind)       :: std
     Logical                :: Found, Each_Found
     Type ( Particle_Data ) :: PD
+    Type ( Coeff_Data )    :: CD
 !
     Call MC%Flux%set_mean ( constant=0.0_rkind, mean_shape=[CD%get_MAX_Number_Energies(),CD%get_Number_Particles()] )
     Call MC%Flux%set_std  ( constant=0.0_rkind )

@@ -76,6 +76,8 @@ Public functions
    * Result - rkind: the standard deviation of the flux
 - get_Flux_STD ( )
    * Result - rkind,alloc,dimen(:,:): all flux standard deviation
+- get_Flux ( )
+   * Result - (Statistical_Math_Data_2): all mean and standard deviation flux results
 - get_Flux_Reduce_Particle ( )
    * Result - statistical_math_1: the mean and standard deviation reduced along particle
 - get_Flux_Reduce_Energy ( )
@@ -84,9 +86,8 @@ Public functions
    * Result - statistical_math_1: the mean and standard deviation reduced along particle and energy
 
 Public subroutines
-- Get_MCNP_Data ( FILE, CD, tally_bin, debug )
+- Get_MCNP_Data ( FILE, tally_bin, debug )
    * FILE      - Char(*): the MCTAL file name
-   * CD        - Coeff_Data: the structure that contains all the parameters and functions necessary to match the Sato coefficient data
    * tally_bin - ikind: the starting MCNP tally number of the data wanted
    * debug     - logical, Optional: a flag to control debug output
 
@@ -97,18 +98,17 @@ Public data
 
 ```fortran
 Use kind_parameters_mod
-Use coeff_data_mod
 Use mcnp_data_mod
 !
 Type ( MCNP_Data )  :: MC
-Type ( Coeff_Data ) :: CD
 !
 ! get the MCTAL file name
 !
-! the F4 tallies are 0/1000 with
+! the F4 tallies are 00 with
 !   tallies = 14, 24, 34, 44, 54, 64, and 74
+! these tallies much match the Sato data
 !
-Call MC%Get_MCNP_Data ( FILE, CD, 0_ikind, .true. )
+Call MC%Get_MCNP_Data ( FILE, 0_ikind, .true. )
 ```
 
 # Called Objects

@@ -1,12 +1,13 @@
 Module mcnp_data_mod
 !
+!****************************************************************************************************
 ! Units:
 !  energies - MeV
 !  Flux - particles/cm^2
+!****************************************************************************************************
 !
   Use kind_parameters_mod
   Use statistical_math_data_mod
-  Use coeff_data_mod
   Use mctal_data_mod
 !
   Implicit None
@@ -14,13 +15,20 @@ Module mcnp_data_mod
   Private
   Public MCNP_Data
 !
+!****************************************************************************************************
+! The MCNP_Data user type
+!****************************************************************************************************
+!
   Type MCNP_Data
+!
      Private
+!
      Integer(KIND=ikind)                              :: Number_Particles
      Integer(KIND=ikind), Allocatable, Dimension(:)   :: Number_Energies, ZAID        !                           1:CD%get_Number_Particles()
      Real(KIND=rkind),    Allocatable, Dimension(:,:) :: Energy                       ! 1:CD%get_Number_Energy(), 1:CD%get_Number_Particles()
      Type ( Statistical_Math_Data_2 )                 :: Flux                         ! 1:CD%get_Number_Energy(), 1:CD%get_Number_Particles()
      Logical                                          :: GCR
+!
   Contains
 !
     Procedure, Public  :: Get_MCNP_Data
@@ -50,6 +58,10 @@ Module mcnp_data_mod
 !
   End Type MCNP_Data
 !
+!****************************************************************************************************
+! 
+!****************************************************************************************************
+!
   Type Particle_Data
      Integer(KIND=ikind) :: Index, ZAID
      Character(LEN=128)  :: Name
@@ -57,24 +69,26 @@ Module mcnp_data_mod
 !
   Interface
 !
+!****************************************************************************************************
 ! Major routine to call
+!****************************************************************************************************
 !
-     Module Subroutine Get_MCNP_Data ( MC, FILE, CD, tally_bin, debug )
+     Module Subroutine Get_MCNP_Data ( MC, FILE, tally_bin, debug )
        Implicit None
        Class ( MCNP_Data ), Intent(out) :: MC
        Character(Len=*),    Intent(in)  :: FILE
-       Type ( Coeff_Data ), Intent(in)  :: CD
        Integer(KIND=ikind), Intent(in)  :: tally_bin
        Logical, Optional,   Intent(in)  :: debug
      End Subroutine Get_MCNP_Data
 !
+!****************************************************************************************************
 ! Private routines
+!****************************************************************************************************
 !
-     Module Subroutine Convert ( MC, RMD, CD, tally_bin, debug )
+     Module Subroutine Convert ( MC, RMD, tally_bin, debug )
        Implicit None
        Class ( MCNP_Data ), Intent(inout) :: MC
        Type ( MCTAL_Data ), Intent(in)    :: RMD
-       Type ( Coeff_Data ), Intent(in)    :: CD
        Integer(KIND=ikind), Intent(in)    :: tally_bin
        Logical,             Intent(in)    :: debug
      End Subroutine Convert
@@ -108,7 +122,9 @@ Module mcnp_data_mod
        Logical                            :: T
      End Function Ends_in_4
 !
-! Get accessors
+!****************************************************************************************************
+! Get index accessors
+!****************************************************************************************************
 !
      Module Function get_Number_Particles ( MC ) Result ( num )
        Implicit None
@@ -142,6 +158,10 @@ Module mcnp_data_mod
        Integer(KIND=ikind), Allocatable, Dimension(:) :: zaid
      End Function get_ZAID_array
 !
+!****************************************************************************************************
+! Get energy accessors
+!****************************************************************************************************
+!
      Module Function get_Energy_element ( MC, E_indx, P_indx ) Result ( energy )
        Implicit None
        Class ( MCNP_Data ), Intent(inout) :: MC
@@ -154,6 +174,10 @@ Module mcnp_data_mod
        Class ( MCNP_Data ),            Intent(inout) :: MC
        Real(KIND=rkind), Allocatable, Dimension(:,:) :: energy
      End Function get_Energy_array
+!
+!****************************************************************************************************
+! Get flux accessors
+!****************************************************************************************************
 !
      Module Function get_Flux_Mean_element ( MC, E_indx, P_indx ) Result ( mean )
        Implicit None
@@ -181,12 +205,15 @@ Module mcnp_data_mod
        Real(KIND=rkind), Allocatable, Dimension(:,:) :: std
      End Function get_Flux_STD_array
 !
-     Module Function get_Flux ( MC, CD ) Result ( data )
+     Module Function get_Flux ( MC ) Result ( data )
        Implicit None
        Class ( MCNP_Data ), Intent(inout) :: MC
-       Type ( Coeff_Data ), Intent(in)    :: CD
        Type ( Statistical_Math_Data_2 )   :: data
      End Function get_Flux
+!
+!****************************************************************************************************
+! Get reduced flux accessors
+!****************************************************************************************************
 !
      Module Function get_Flux_Reduce_Particle ( MC ) Result ( data )
        Implicit None

@@ -100,8 +100,10 @@ Contains
 !************************************************************
 !
   Module Procedure get_Flux
+     Use coeff_data_mod
      Integer(KIND=ikind),           Dimension(2)   :: mean_shape
-     Real(KIND=rkind), Allocatable, Dimension(:,:) :: mean, std  
+     Real(KIND=rkind), Allocatable, Dimension(:,:) :: mean, std
+     Type ( Coeff_Data )                           :: CD
      Allocate ( mean ( CD%get_MAX_Number_Energies(), CD%get_Number_Particles() ) )
      Allocate ( std  ( CD%get_MAX_Number_Energies(), CD%get_Number_Particles() ) )
      mean_shape =    [ CD%get_MAX_Number_Energies(), CD%get_Number_Particles() ]
