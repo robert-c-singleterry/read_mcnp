@@ -200,10 +200,4 @@ Checking Tally number:      34     Converting Tally    34                to inde
 Checking Tally number:      44     Converting Tally    44                to index,zaid,name:     4 Triton          01003
 Checking Tally number:      54     Converting Tally    54                to index,zaid,name:     5 Helion          02003
 Checking Tally number:      64     Converting Tally    64                to index,zaid,name:     6 Alpha           02004
- val   :   0.000000000000000E+000
- expect:   5.397360000000000E-005
- tol   :    1.00000000000000     
-Last particle, sixth to last energy, mean failed
-<ERROR> Execution for object " test " returned exit code  128
-<ERROR> *cmd_run*:stopping due to failed executions
-STOP 128
+ Test passed.

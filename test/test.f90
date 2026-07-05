@@ -73,8 +73,8 @@ Program test
 !
         If ( absolute ( MC%get_Flux_Mean(6,1),                                                                           3.80449_rkind        ) ) Error Stop "First particle, sixth energy, mean failed"
         If ( absolute ( MC%get_Flux_STD(6,1),                                                                            2.655153571_rkind    ) ) Error Stop "First particle, sixth energy, std failed"
-        If ( absolute ( MC%get_Flux_Mean(MC%get_Number_Energies(MC%get_Number_Particles()-6),MC%get_Number_Particles()), 5.39736e-05_rkind    ) ) Error Stop "Last particle, sixth to last energy, mean failed"
-        If ( absolute ( MC%get_Flux_STD (MC%get_Number_Energies(MC%get_Number_Particles()-6),MC%get_Number_Particles()), 3.196316592e-5_rkind ) ) Error Stop "Last particle, sixth to last energy, std failed"
+        If ( absolute ( MC%get_Flux_Mean(MC%get_Number_Energies(MC%get_Number_Particles())-6,MC%get_Number_Particles()), 5.39736e-05_rkind    ) ) Error Stop "Last particle, sixth to last energy, mean failed"
+        If ( absolute ( MC%get_Flux_STD (MC%get_Number_Energies(MC%get_Number_Particles())-6,MC%get_Number_Particles()), 3.196316592e-5_rkind ) ) Error Stop "Last particle, sixth to last energy, std failed"
 !
      Else If ( bc .eq. 3_ikind ) Then
 !
