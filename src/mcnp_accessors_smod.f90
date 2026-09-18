@@ -111,6 +111,7 @@ Contains
      Call MC%Flux%get_std  ( std  )
      Call data%set_mean ( mean, mean_shape=mean_shape )
      Call data%set_std  ( std                         )
+     Deallocate ( mean, std )
   End Procedure get_Flux
 !
 !************************************************************
